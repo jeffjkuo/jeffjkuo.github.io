@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Media Appearance | Jeffrey Kuo</title>
+    <link href="/CSS/style.css" type="text/css" rel="stylesheet" />
+    <style>
+        body {
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
+            background: #f5f5f7;
+            color: #1d1d1f;
+            line-height: 1.7;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem 1.2rem 3rem;
+            box-sizing: border-box;
+        }
+
+        .card {
+            background: #ffffff;
+            border-radius: 18px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.07);
+            padding: 1.8rem 2rem;
+        }
+
+        h1 {
+            margin: 0 0 0.25rem;
+            font-size: 2rem;
+            letter-spacing: -0.02em;
+        }
+
+        .date {
+            margin: 0 0 1.2rem;
+            color: #6e6e73;
+            font-size: 0.95rem;
+        }
+
+        p {
+            margin: 0.85rem 0;
+            color: #3a3a3c;
+        }
+
+        .actions {
+            margin-top: 1.4rem;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.6rem;
+        }
+
+        .btn {
+            display: inline-block;
+            text-decoration: none;
+            border: 1px solid #d2d2d7;
+            color: #1d1d1f;
+            background: #f2f2f7;
+            border-radius: 10px;
+            padding: 0.42rem 0.86rem;
+            font-weight: 500;
+        }
+
+        .btn:hover,
+        .btn:focus {
+            background: #dfeefe;
+            border-color: #9fc3ea;
+            color: #0b3b8c;
+        }
+
+        @media (max-width: 600px) {
+            .card {
+                padding: 1.4rem 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <main class="container">
+        <article class="card">
+            <h1>TaiwanPlus – The Chain Maker: TSMC’s U.S. Expansion</h1>
+            <p class="date"><time datetime="2026-10-28">October 28, 2026</time></p>
+
+            <p>Jeffrey Kuo appeared as an economic commentator on TaiwanPlus’s <em>The Chain Maker</em> to discuss TSMC’s potential expansion into Texas and its implications for Taiwan–U.S. economic relations. Drawing on his expertise in international trade and applied economics, he examined the role of industrial agglomeration, human capital, regional competitiveness, and government incentives in semiconductor investment decisions. The discussion also explored Taiwan’s semiconductor competitiveness and its evolving role in global supply chains.</p>
+
+            <div class="actions">
+                <a class="btn" href="https://www.youtube.com/watch?v=DnRG_TD_7ng" target="_blank" rel="noopener noreferrer">Watch the full interview on YouTube</a>
+                <a class="btn" href="index.html">Back to Home</a>
+            </div>
+        </article>
+    </main>
+</body>
+</html>
